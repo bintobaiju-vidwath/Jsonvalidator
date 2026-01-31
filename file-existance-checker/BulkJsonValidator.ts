@@ -91,7 +91,7 @@ function findFileRecursive(root, filename) {
     }
     return null;
 }
-
+// buildHTML function
 function buildHTML(title, rows, summary) {
     return `
 <!DOCTYPE html>

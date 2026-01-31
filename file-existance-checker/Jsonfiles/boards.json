@@ -1,0 +1,313 @@
+{
+  "pagetytpe": "list",
+  "data": [
+    {
+      "board_id": "1",
+      "boardname": "ಕನ್ನಡ ಮಾಧ್ಯಮ",
+      "thumbnail": "assets/images/kannada_medium.png",
+      "grade": [
+        {
+          "class_id": "1",
+          "classname": "Grade 1",
+          "board_id": "1",
+          "thumb": "assets/images/KG1.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "2",
+          "classname": "Grade 2",
+          "board_id": "1",
+          "thumb": "assets/images/KG2.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "3",
+          "classname": "Grade 3",
+          "board_id": "1",
+          "thumb": "assets/images/KG3.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "4",
+          "classname": "Grade 4",
+          "board_id": "1",
+          "thumb": "assets/images/KG4.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "5",
+          "classname": "Grade 5",
+          "board_id": "1",
+          "thumb": "assets/images/KG5.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "6",
+          "classname": "Grade 6",
+          "board_id": "1",
+          "thumb": "assets/images/KG6.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "7",
+          "classname": "Grade 7",
+          "board_id": "1",
+          "thumb": "assets/images/KG7.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "8",
+          "classname": "Grade 8",
+          "board_id": "1",
+          "thumb": "assets/images/KG8.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "9",
+          "classname": "Grade 9",
+          "board_id": "1",
+          "thumb": "assets/images/KG9.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "10",
+          "classname": "Grade 10",
+          "board_id": "1",
+          "thumb": "assets/images/KG10.png",
+          "Status": "1"
+        }
+      ]
+    },
+    {
+      "boardname": "English Medium",
+      "board_id": "2",
+      "thumbnail": "assets/images/englishmedium.png",
+      "grade": [
+        {
+          "class_id": "101",
+          "classname": "Grade 1",
+          "board_id": "2",
+          "thumb": "assets/images/EG1.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "102",
+          "classname": "Grade 2",
+          "board_id": "2",
+          "thumb": "assets/images/EG2.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "103",
+          "classname": "Grade 3",
+          "board_id": "2",
+          "thumb": "assets/images/EG3.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "104",
+          "classname": "Grade 4",
+          "board_id": "2",
+          "thumb": "assets/images/EG4.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "105",
+          "classname": "Grade 5",
+          "board_id": "2",
+          "thumb": "assets/images/EG5.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "106",
+          "classname": "Grade 6",
+          "board_id": "2",
+          "thumb": "assets/images/EG6.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "107",
+          "classname": "Grade 7",
+          "board_id": "2",
+          "thumb": "assets/images/EG7.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "108",
+          "classname": "Grade 8",
+          "board_id": "2",
+          "thumb": "assets/images/EG8.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "109",
+          "classname": "Grade 9",
+          "board_id": "2",
+          "thumb": "assets/images/EG9.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "110",
+          "classname": "Grade 10",
+          "board_id": "2",
+          "thumb": "assets/images/EG10.png",
+          "Status": "1"
+        }
+      ]
+    },
+    {
+      "boardname": "CBSE",
+      "board_id": "3",
+      "thumbnail": "assets/images/cbse.png",
+      "grade": [
+        {
+          "class_id": "201",
+          "classname": "Grade 1",
+          "board_id": "3",
+          "thumb": "assets/images/EG1.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "202",
+          "classname": "Grade 2",
+          "board_id": "3",
+          "thumb": "assets/images/EG2.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "203",
+          "classname": "Grade 3",
+          "board_id": "3",
+          "thumb": "assets/images/EG3.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "204",
+          "classname": "Grade 4",
+          "board_id": "3",
+          "thumb": "assets/images/EG4.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "205",
+          "classname": "Grade 5",
+          "board_id": "3",
+          "thumb": "assets/images/EG5.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "206",
+          "classname": "Grade 6",
+          "board_id": "3",
+          "thumb": "assets/images/EG6.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "207",
+          "classname": "Grade 7",
+          "board_id": "3",
+          "thumb": "assets/images/EG7.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "208",
+          "classname": "Grade 8",
+          "board_id": "3",
+          "thumb": "assets/images/EG8.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "209",
+          "classname": "Grade 9",
+          "board_id": "3",
+          "thumb": "assets/images/EG9.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "210",
+          "classname": "Grade 10",
+          "board_id": "3",
+          "thumb": "assets/images/EG10.png",
+          "Status": "1"
+        }
+      ]
+    },
+    {
+      "boardname": "URDU",
+      "board_id": "4",
+      "thumbnail": "assets/images/urdumedium.png",
+      "grade": [
+        {
+          "class_id": "301",
+          "classname": "Grade 1",
+          "board_id": "4",
+          "thumb": "assets/images/UG1.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "302",
+          "classname": "Grade 2",
+          "board_id": "4",
+          "thumb": "assets/images/UG2.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "303",
+          "classname": "Grade 3",
+          "board_id": "4",
+          "thumb": "assets/images/UG3.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "304",
+          "classname": "Grade 4",
+          "board_id": "4",
+          "thumb": "assets/images/UG4.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "305",
+          "classname": "Grade 5",
+          "board_id": "4",
+          "thumb": "assets/images/UG5.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "306",
+          "classname": "Grade 6",
+          "board_id": "4",
+          "thumb": "assets/images/UG6.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "307",
+          "classname": "Grade 7",
+          "board_id": "4",
+          "thumb": "assets/images/UG7.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "308",
+          "classname": "Grade 8",
+          "board_id": "4",
+          "thumb": "assets/images/UG8.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "309",
+          "classname": "Grade 9",
+          "board_id": "4",
+          "thumb": "assets/images/UG9.png",
+          "Status": "1"
+        },
+        {
+          "class_id": "310",
+          "classname": "Grade 10",
+          "board_id": "4",
+          "thumb": "assets/images/UG10.png",
+          "Status": "1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2072 @@
+{
+  "data":[
+    {
+      "subject_id": "170",
+      "subjectname": "ಕನ್ನಡ 01",
+      "class_id": "1",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Kannada01.png",
+      "subject_code_id": "1",
+      "status": "1"
+    },
+    {
+      "subject_id": "171",
+      "subjectname": "English 01",
+      "class_id": "1",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/English01.png",
+      "subject_code_id": "3",
+      "status": "1"
+    },
+    {
+      "subject_id": "172",
+      "subjectname": "ಕನ್ನಡ 02",
+      "class_id": "1",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Kannada02.png",
+      "subject_code_id": "2",
+      "status": "1"
+    },
+    {
+      "subject_id": "173",
+      "subjectname": "English 02",
+      "class_id": "1",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/English02.png",
+      "subject_code_id": "4",
+      "status": "1"
+    },
+    {
+      "subject_id": "175",
+      "subjectname": "ಗಣಿತಶಾಸ್ತ್ರ",
+      "class_id": "1",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KMathematics.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "176",
+      "subjectname": "ಪರಿಸರ ಅಧ್ಯಯನ",
+      "class_id": "1",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KEVS.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "177",
+      "subjectname": "Stories",
+      "class_id": "1",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Stories.png",
+      "subject_code_id": "9",
+      "status": "1"
+    },
+    {
+      "subject_id": "178",
+      "subjectname": "Rhymes",
+      "class_id": "1",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Rhymes.png",
+      "subject_code_id": "10",
+      "status": "1"
+    },
+    {
+      "subject_id": "184",
+      "subjectname": "ಕನ್ನಡ 01",
+      "class_id": "2",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Kannada01.png",
+      "subject_code_id": "1",
+      "status": "1"
+    },
+    {
+      "subject_id": "185",
+      "subjectname": "English 01",
+      "class_id": "2",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/English01.png",
+      "subject_code_id": "3",
+      "status": "1"
+    },
+    {
+      "subject_id": "186",
+      "subjectname": "ಕನ್ನಡ 02",
+      "class_id": "2",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Kannada02.png",
+      "subject_code_id": "2",
+      "status": "1"
+    },
+    {
+      "subject_id": "187",
+      "subjectname": "English 02",
+      "class_id": "2",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/English02.png",
+      "subject_code_id": "4",
+      "status": "1"
+    },
+    {
+      "subject_id": "189",
+      "subjectname": "ಗಣಿತಶಾಸ್ತ್ರ",
+      "class_id": "2",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KMathematics.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "190",
+      "subjectname": "ಪರಿಸರ ಅಧ್ಯಯನ",
+      "class_id": "2",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KEVS.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "191",
+      "subjectname": "Stories",
+      "class_id": "2",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Stories.png",
+      "subject_code_id": "9",
+      "status": "1"
+    },
+    {
+      "subject_id": "192",
+      "subjectname": "Rhymes",
+      "class_id": "2",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Rhymes.png",
+      "subject_code_id": "10",
+      "status": "1"
+    },
+    {
+      "subject_id": "198",
+      "subjectname": "ಕನ್ನಡ 01",
+      "class_id": "3",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Kannada01.png",
+      "subject_code_id": "1",
+      "status": "1"
+    },
+    {
+      "subject_id": "199",
+      "subjectname": "English 01",
+      "class_id": "3",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/English01.png",
+      "subject_code_id": "3",
+      "status": "1"
+    },
+    {
+      "subject_id": "200",
+      "subjectname": "ಕನ್ನಡ 02",
+      "class_id": "3",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Kannada02.png",
+      "subject_code_id": "2",
+      "status": "1"
+    },
+    {
+      "subject_id": "201",
+      "subjectname": "English 02",
+      "class_id": "3",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/English02.png",
+      "subject_code_id": "4",
+      "status": "1"
+    },
+    {
+      "subject_id": "203",
+      "subjectname": "ಗಣಿತಶಾಸ್ತ್ರ",
+      "class_id": "3",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KMathematics.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "204",
+      "subjectname": "ಪರಿಸರ ಅಧ್ಯಯನ",
+      "class_id": "3",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KEVS.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "205",
+      "subjectname": "Stories",
+      "class_id": "3",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Stories.png",
+      "subject_code_id": "9",
+      "status": "1"
+    },
+    {
+      "subject_id": "206",
+      "subjectname": "Rhymes",
+      "class_id": "3",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Rhymes.png",
+      "subject_code_id": "10",
+      "status": "1"
+    },
+    {
+      "subject_id": "212",
+      "subjectname": "ಕನ್ನಡ 01",
+      "class_id": "4",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Kannada01.png",
+      "subject_code_id": "1",
+      "status": "1"
+    },
+    {
+      "subject_id": "213",
+      "subjectname": "English 01",
+      "class_id": "4",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/English01.png",
+      "subject_code_id": "3",
+      "status": "1"
+    },
+    {
+      "subject_id": "214",
+      "subjectname": "ಕನ್ನಡ 02",
+      "class_id": "4",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Kannada02.png",
+      "subject_code_id": "2",
+      "status": "1"
+    },
+    {
+      "subject_id": "215",
+      "subjectname": "English 02",
+      "class_id": "4",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/English02.png",
+      "subject_code_id": "4",
+      "status": "1"
+    },
+    {
+      "subject_id": "216",
+      "subjectname": "ಗಣಿತಶಾಸ್ತ್ರ",
+      "class_id": "4",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KMathematics.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "217",
+      "subjectname": "ಪರಿಸರ ಅಧ್ಯಯನ",
+      "class_id": "4",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KEVS.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "223",
+      "subjectname": "ಕನ್ನಡ 01",
+      "class_id": "5",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Kannada01.png",
+      "subject_code_id": "1",
+      "status": "1"
+    },
+    {
+      "subject_id": "224",
+      "subjectname": "English 01",
+      "class_id": "5",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/English01.png",
+      "subject_code_id": "3",
+      "status": "1"
+    },
+    {
+      "subject_id": "225",
+      "subjectname": "ಕನ್ನಡ 02",
+      "class_id": "5",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Kannada02.png",
+      "subject_code_id": "2",
+      "status": "1"
+    },
+    {
+      "subject_id": "226",
+      "subjectname": "English 02",
+      "class_id": "5",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/English02.png",
+      "subject_code_id": "4",
+      "status": "1"
+    },
+    {
+      "subject_id": "227",
+      "subjectname": "ಗಣಿತಶಾಸ್ತ್ರ",
+      "class_id": "5",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KMathematics.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "228",
+      "subjectname": "ಪರಿಸರ ಅಧ್ಯಯನ",
+      "class_id": "5",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KEVS.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+
+    {
+      "subject_id": "235",
+      "subjectname": "ಕನ್ನಡ 01",
+      "subject_code": "1",
+      "class_id": "6",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Kannada01.png",
+      "subject_code_id": "1",
+      "status": "1"
+    },
+    {
+      "subject_id": "236",
+      "subjectname": "English 01",
+      "subject_code": "2",
+      "class_id": "6",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/English01.png",
+      "subject_code_id": "3",
+      "status": "1"
+    },
+    {
+      "subject_id": "237",
+      "subjectname": "ಕನ್ನಡ 02",
+      "subject_code": "3",
+      "class_id": "6",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Kannada02.png",
+      "subject_code_id": "2",
+      "status": "1"
+    },
+    {
+      "subject_id": "238",
+      "subjectname": "English 02",
+      "subject_code": "4",
+      "class_id": "6",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/English02.png",
+      "subject_code_id": "4",
+      "status": "1"
+    },
+    {
+      "subject_id": "239",
+      "subjectname": "हिंदी 03",
+      "subject_code": "5",
+      "class_id": "6",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Hindi.png",
+      "subject_code_id": "5",
+      "status": "1"
+    },
+    {
+      "subject_id": "240",
+      "subjectname": "ಅಂಕಗಣಿತ",
+      "subject_code": "8",
+      "class_id": "6",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KArithmetic.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+
+    {
+      "subject_id": "242",
+      "subjectname": "ರೇಖಾಗಣಿತ",
+      "subject_code": "10",
+      "class_id": "6",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KGeometry.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "243",
+      "subjectname": "ಭೌತಶಾಸ್ತ್ರ",
+      "subject_code": "11",
+      "class_id": "6",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KPhysics.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "244",
+      "subjectname": "ರಸಾಯನಶಾಸ್ತ್ರ",
+      "subject_code": "12",
+      "class_id": "6",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KChemistry.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "245",
+      "subjectname": "ಜೀವಶಾಸ್ತ್ರ",
+      "subject_code": "13",
+      "class_id": "6",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KBiology.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "246",
+      "subjectname": "ಇತಿಹಾಸ",
+      "subject_code": "14",
+      "class_id": "6",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KHistory.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "247",
+      "subjectname": "ಪೌರನೀತಿ",
+      "subject_code": "15",
+      "class_id": "6",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Kcivics.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "248",
+      "subjectname": "ಭೂಗೋಳಶಾಸ್ತ್ರ",
+      "subject_code": "16",
+      "class_id": "6",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KGeography.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "257",
+      "subjectname": "ಕನ್ನಡ 01",
+      "class_id": "7",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Kannada01.png",
+      "subject_code_id": "1",
+      "status": "1"
+    },
+    {
+      "subject_id": "258",
+      "subjectname": "English 01",
+      "class_id": "7",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/English01.png",
+      "subject_code_id": "3",
+      "status": "1"
+    },
+    {
+      "subject_id": "259",
+      "subjectname": "ಕನ್ನಡ 02",
+      "class_id": "7",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Kannada02.png",
+      "subject_code_id": "2",
+      "status": "1"
+    },
+    {
+      "subject_id": "260",
+      "subjectname": "English 02",
+      "class_id": "7",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/English02.png",
+      "subject_code_id": "4",
+      "status": "1"
+    },
+    {
+      "subject_id": "261",
+      "subjectname": "हिंदी 03",
+      "class_id": "7",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Hindi.png",
+      "subject_code_id": "5",
+      "status": "1"
+    },
+    {
+      "subject_id": "262",
+      "subjectname": "ಅಂಕಗಣಿತ",
+      "class_id": "7",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KArithmetic.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "263",
+      "subjectname": "ಬೀಜಗಣಿತ",
+      "class_id": "7",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KAlgebra.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "264",
+      "subjectname": "ರೇಖಾಗಣಿತ",
+      "class_id": "7",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KGeometry.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "265",
+      "subjectname": "ಭೌತಶಾಸ್ತ್ರ",
+      "class_id": "7",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KPhysics.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "266",
+      "subjectname": "ರಸಾಯನಶಾಸ್ತ್ರ",
+      "class_id": "7",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KChemistry.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "267",
+      "subjectname": "ಜೀವಶಾಸ್ತ್ರ",
+      "class_id": "7",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KBiology.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "268",
+      "subjectname": "ಇತಿಹಾಸ",
+      "class_id": "7",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KHistory.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "269",
+      "subjectname": "ಪೌರನೀತಿ",
+      "class_id": "7",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Kcivics.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "270",
+      "subjectname": "ಭೂಗೋಳಶಾಸ್ತ್ರ",
+      "class_id": "7",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KGeography.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "279",
+      "subjectname": "ಕನ್ನಡ 01",
+      "class_id": "8",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Kannada01.png",
+      "subject_code_id": "1",
+      "status": "1"
+    },
+    {
+      "subject_id": "280",
+      "subjectname": "English 01",
+      "class_id": "8",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/English01.png",
+      "subject_code_id": "3",
+      "status": "1"
+    },
+    {
+      "subject_id": "281",
+      "subjectname": "ಕನ್ನಡ 02",
+      "class_id": "8",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Kannada02.png",
+      "subject_code_id": "2",
+      "status": "1"
+    },
+    {
+      "subject_id": "282",
+      "subjectname": "English 02",
+      "class_id": "8",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/English02.png",
+      "subject_code_id": "4",
+      "status": "1"
+    },
+    {
+      "subject_id": "283",
+      "subjectname": "हिंदी 03",
+      "class_id": "8",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Hindi.png",
+      "subject_code_id": "5",
+      "status": "1"
+    },
+    {
+      "subject_id": "284",
+      "subjectname": "ಅಂಕಗಣಿತ",
+      "class_id": "8",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KArithmetic.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "285",
+      "subjectname": "ಬೀಜಗಣಿತ",
+      "class_id": "8",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KAlgebra.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "286",
+      "subjectname": "ರೇಖಾಗಣಿತ",
+      "class_id": "8",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KGeometry.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "287",
+      "subjectname": "ಭೌತಶಾಸ್ತ್ರ",
+      "class_id": "8",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KPhysics.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "288",
+      "subjectname": "ರಸಾಯನಶಾಸ್ತ್ರ",
+      "class_id": "8",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KChemistry.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "289",
+      "subjectname": "ಜೀವಶಾಸ್ತ್ರ",
+      "class_id": "8",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KBiology.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "290",
+      "subjectname": "ಇತಿಹಾಸ",
+      "class_id": "8",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KHistory.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "291",
+      "subjectname": "ರಾಜ್ಯಶಾಸ್ತ್ರ",
+      "class_id": "8",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KPoliticalScience.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "292",
+      "subjectname": "ಭೂಗೋಳಶಾಸ್ತ್ರ",
+      "class_id": "8",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KGeography.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "293",
+      "subjectname": "ಸಮಾಜಶಾಸ್ತ್ರ",
+      "class_id": "8",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KSociology.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "294",
+      "subjectname": "ಅರ್ಥಶಾಸ್ತ್ರ",
+      "class_id": "8",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KEconomics.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "295",
+      "subjectname": "ವ್ಯವಹಾರ ಅಧ್ಯಯನ",
+      "class_id": "8",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KBusinessStudies.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "300",
+      "subjectname": "ಕನ್ನಡ 01",
+      "class_id": "9",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Kannada01.png",
+      "subject_code_id": "1",
+      "status": "1"
+    },
+    {
+      "subject_id": "301",
+      "subjectname": "English 01",
+      "class_id": "9",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/English01.png",
+      "subject_code_id": "3",
+      "status": "1"
+    },
+    {
+      "subject_id": "302",
+      "subjectname": "ಕನ್ನಡ 02",
+      "class_id": "9",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Kannada02.png",
+      "subject_code_id": "2",
+      "status": "1"
+    },
+    {
+      "subject_id": "303",
+      "subjectname": "English 02",
+      "class_id": "9",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/English02.png",
+      "subject_code_id": "4",
+      "status": "1"
+    },
+    {
+      "subject_id": "304",
+      "subjectname": "हिंदी 03",
+      "class_id": "9",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Hindi.png",
+      "subject_code_id": "5",
+      "status": "1"
+    },
+    {
+      "subject_id": "305",
+      "subjectname": "ಅಂಕಗಣಿತ",
+      "class_id": "9",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KArithmetic.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "306",
+      "subjectname": "ಬೀಜಗಣಿತ",
+      "class_id": "9",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KAlgebra.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "307",
+      "subjectname": "ರೇಖಾಗಣಿತ",
+      "class_id": "9",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KGeometry.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "308",
+      "subjectname": "ಭೌತಶಾಸ್ತ್ರ",
+      "class_id": "9",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KPhysics.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "309",
+      "subjectname": "ರಸಾಯನಶಾಸ್ತ್ರ",
+      "class_id": "9",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KChemistry.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "310",
+      "subjectname": "ಜೀವಶಾಸ್ತ್ರ",
+      "class_id": "9",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KBiology.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "311",
+      "subjectname": "ಇತಿಹಾಸ",
+      "class_id": "9",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KHistory.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "312",
+      "subjectname": "ರಾಜ್ಯಶಾಸ್ತ್ರ",
+      "class_id": "9",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KPoliticalScience.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "313",
+      "subjectname": "ಭೂಗೋಳಶಾಸ್ತ್ರ",
+      "class_id": "9",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KGeography.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "314",
+      "subjectname": "ಸಮಾಜಶಾಸ್ತ್ರ",
+      "class_id": "9",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KSociology.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "315",
+      "subjectname": "ಅರ್ಥಶಾಸ್ತ್ರ",
+      "class_id": "9",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KEconomics.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "316",
+      "subjectname": "ವ್ಯವಹಾರ ಅಧ್ಯಯನ",
+      "class_id": "9",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KBusinessStudies.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "322",
+      "subjectname": "ಕನ್ನಡ 01",
+      "class_id": "10",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Kannada01.png",
+      "subject_code_id": "1",
+      "status": "1"
+    },
+    {
+      "subject_id": "323",
+      "subjectname": "English 01",
+      "class_id": "10",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/English01.png",
+      "subject_code_id": "3",
+      "status": "1"
+    },
+    {
+      "subject_id": "324",
+      "subjectname": "ಕನ್ನಡ 02",
+      "class_id": "10",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Kannada02.png",
+      "subject_code_id": "2",
+      "status": "1"
+    },
+    {
+      "subject_id": "325",
+      "subjectname": "English 02",
+      "class_id": "10",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/English02.png",
+      "subject_code_id": "4",
+      "status": "1"
+    },
+    {
+      "subject_id": "326",
+      "subjectname": "हिंदी 03",
+      "class_id": "10",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/Hindi.png",
+      "subject_code_id": "5",
+      "status": "1"
+    },
+    {
+      "subject_id": "327",
+      "subjectname": "ಅಂಕಗಣಿತ",
+      "class_id": "10",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KArithmetic.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "328",
+      "subjectname": "ಬೀಜಗಣಿತ",
+      "class_id": "10",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KAlgebra.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "329",
+      "subjectname": "ರೇಖಾಗಣಿತ",
+      "class_id": "10",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KGeometry.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "330",
+      "subjectname": "ಭೌತಶಾಸ್ತ್ರ",
+      "class_id": "10",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KPhysics.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "331",
+      "subjectname": "ರಸಾಯನಶಾಸ್ತ್ರ",
+      "class_id": "10",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KChemistry.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "332",
+      "subjectname": "ಜೀವಶಾಸ್ತ್ರ",
+      "class_id": "10",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KBiology.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "333",
+      "subjectname": "ಇತಿಹಾಸ",
+      "class_id": "10",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KHistory.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "334",
+      "subjectname": "ರಾಜ್ಯಶಾಸ್ತ್ರ",
+      "class_id": "10",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KPoliticalScience.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "335",
+      "subjectname": "ಭೂಗೋಳಶಾಸ್ತ್ರ",
+      "class_id": "10",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KGeography.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "336",
+      "subjectname": "ಸಮಾಜಶಾಸ್ತ್ರ",
+      "class_id": "10",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KSociology.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "337",
+      "subjectname": "ಅರ್ಥಶಾಸ್ತ್ರ",
+      "class_id": "10",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KEconomics.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "338",
+      "subjectname": "ವ್ಯವಹಾರ ಅಧ್ಯಯನ",
+      "class_id": "10",
+      "board_id": "1",
+      "thumbnails": "assets/subjectimages/KBusinessStudies.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "20",
+      "subjectname": "ಕನ್ನಡ 01",
+      "class_id": "107",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Kannada01.png",
+      "subject_code_id": "1",
+      "status": "1"
+    },
+    {
+      "subject_id": "21",
+      "subjectname": "English 01",
+      "class_id": "107",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/English01.png",
+      "subject_code_id": "3",
+      "status": "1"
+    },
+    {
+      "subject_id": "22",
+      "subjectname": "ಕನ್ನಡ 02",
+      "class_id": "107",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Kannada02.png",
+      "subject_code_id": "2",
+      "status": "1"
+    },
+    {
+      "subject_id": "23",
+      "subjectname": "English 02",
+      "class_id": "107",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/English02.png",
+      "subject_code_id": "4",
+      "status": "1"
+    },
+    {
+      "subject_id": "24",
+      "subjectname": "हिंदी 03",
+      "class_id": "107",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Hindi.png",
+      "subject_code_id": "5",
+      "status": "1"
+    },
+    {
+      "subject_id": "25",
+      "subjectname": "Arithmetic",
+      "class_id": "107",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Arithmetic.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "26",
+      "subjectname": "Algebra",
+      "class_id": "107",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Algebra.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "27",
+      "subjectname": "Geometry",
+      "class_id": "107",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Geometry.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "28",
+      "subjectname": "Physics",
+      "class_id": "107",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Physics.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "29",
+      "subjectname": "Chemistry",
+      "class_id": "107",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Chemistry.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "30",
+      "subjectname": "Biology",
+      "class_id": "107",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Biology.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "31",
+      "subjectname": "History",
+      "class_id": "107",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/History.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "32",
+      "subjectname": "Civics",
+      "class_id": "107",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Ecivics.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "33",
+      "subjectname": "Geography",
+      "class_id": "107",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Geography.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "40",
+      "subjectname": "ಕನ್ನಡ 01",
+      "class_id": "108",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Kannada01.png",
+      "subject_code_id": "1",
+      "status": "1"
+    },
+    {
+      "subject_id": "41",
+      "subjectname": "English 01",
+      "class_id": "108",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/English01.png",
+      "subject_code_id": "3",
+      "status": "1"
+    },
+    {
+      "subject_id": "42",
+      "subjectname": "ಕನ್ನಡ 02",
+      "class_id": "108",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Kannada02.png",
+      "subject_code_id": "2",
+      "status": "1"
+    },
+    {
+      "subject_id": "43",
+      "subjectname": "English 02",
+      "class_id": "108",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/English02.png",
+      "subject_code_id": "4",
+      "status": "1"
+    },
+    {
+      "subject_id": "44",
+      "subjectname": "हिंदी 03",
+      "class_id": "108",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Hindi.png",
+      "subject_code_id": "5",
+      "status": "1"
+    },
+    {
+      "subject_id": "45",
+      "subjectname": "Arithmetic",
+      "class_id": "108",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Arithmetic.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "46",
+      "subjectname": "Algebra",
+      "class_id": "108",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Algebra.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "47",
+      "subjectname": "Geometry",
+      "class_id": "108",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Geometry.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "48",
+      "subjectname": "Physics",
+      "class_id": "108",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Physics.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "49",
+      "subjectname": "Chemistry",
+      "class_id": "108",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Chemistry.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "50",
+      "subjectname": "Biology",
+      "class_id": "108",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Biology.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "51",
+      "subjectname": "History",
+      "class_id": "108",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/History.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "52",
+      "subjectname": "Political science",
+      "class_id": "108",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/PoliticalScience.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "53",
+      "subjectname": "Geography",
+      "class_id": "108",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Geography.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "54",
+      "subjectname": "Sociology",
+      "class_id": "108",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Sociology.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "55",
+      "subjectname": "Economics",
+      "class_id": "108",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Economics.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "56",
+      "subjectname": "Business studies",
+      "class_id": "108",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/BusinessStudies.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "60",
+      "subjectname": "ಕನ್ನಡ 01",
+      "class_id": "109",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Kannada01.png",
+      "subject_code_id": "1",
+      "status": "1"
+    },
+    {
+      "subject_id": "61",
+      "subjectname": "English 01",
+      "class_id": "109",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/English01.png",
+      "subject_code_id": "3",
+      "status": "1"
+    },
+    {
+      "subject_id": "62",
+      "subjectname": "ಕನ್ನಡ 02",
+      "class_id": "109",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Kannada02.png",
+      "subject_code_id": "2",
+      "status": "1"
+    },
+    {
+      "subject_id": "63",
+      "subjectname": "English 02",
+      "class_id": "109",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/English02.png",
+      "subject_code_id": "4",
+      "status": "1"
+    },
+    {
+      "subject_id": "64",
+      "subjectname": "हिंदी 03",
+      "class_id": "109",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Hindi.png",
+      "subject_code_id": "5",
+      "status": "1"
+    },
+    {
+      "subject_id": "65",
+      "subjectname": "Arithmetic",
+      "class_id": "109",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Arithmetic.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "66",
+      "subjectname": "Algebra",
+      "class_id": "109",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Algebra.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "67",
+      "subjectname": "Geometry",
+      "class_id": "109",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Geometry.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "68",
+      "subjectname": "Physics",
+      "class_id": "109",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Physics.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "69",
+      "subjectname": "Chemistry",
+      "class_id": "109",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Chemistry.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "70",
+      "subjectname": "Biology",
+      "class_id": "109",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Biology.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "71",
+      "subjectname": "History",
+      "class_id": "109",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/History.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "72",
+      "subjectname": "Political science",
+      "class_id": "109",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/PoliticalScience.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "73",
+      "subjectname": "Geography",
+      "class_id": "109",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Geography.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "74",
+      "subjectname": "Sociology",
+      "class_id": "109",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Sociology.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "75",
+      "subjectname": "Economics",
+      "class_id": "109",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Economics.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "76",
+      "subjectname": "Business studies",
+      "class_id": "109",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/BusinessStudies.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "80",
+      "subjectname": "ಕನ್ನಡ 01",
+      "class_id": "110",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Kannada01.png",
+      "subject_code_id": "1",
+      "status": "1"
+    },
+    {
+      "subject_id": "81",
+      "subjectname": "English 01",
+      "class_id": "110",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/English01.png",
+      "subject_code_id": "3",
+      "status": "1"
+    },
+    {
+      "subject_id": "82",
+      "subjectname": "ಕನ್ನಡ 02",
+      "class_id": "110",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Kannada02.png",
+      "subject_code_id": "2",
+      "status": "1"
+    },
+    {
+      "subject_id": "83",
+      "subjectname": "English 02",
+      "class_id": "110",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/English02.png",
+      "subject_code_id": "4",
+      "status": "1"
+    },
+    {
+      "subject_id": "84",
+      "subjectname": "हिंदी 03",
+      "class_id": "110",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Hindi.png",
+      "subject_code_id": "5",
+      "status": "1"
+    },
+    {
+      "subject_id": "85",
+      "subjectname": "Arithmetic",
+      "class_id": "110",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Arithmetic.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "86",
+      "subjectname": "Algebra",
+      "class_id": "110",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Algebra.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "87",
+      "subjectname": "Geometry",
+      "class_id": "110",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Geometry.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "88",
+      "subjectname": "Physics",
+      "class_id": "110",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Physics.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "89",
+      "subjectname": "Chemistry",
+      "class_id": "110",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Chemistry.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "90",
+      "subjectname": "Biology",
+      "class_id": "110",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Biology.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "91",
+      "subjectname": "History",
+      "class_id": "110",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/History.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "92",
+      "subjectname": "Political science",
+      "class_id": "110",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/PoliticalScience.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "93",
+      "subjectname": "Geography",
+      "class_id": "110",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Geography.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "94",
+      "subjectname": "Sociology",
+      "class_id": "110",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Sociology.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "95",
+      "subjectname": "Economics",
+      "class_id": "110",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Economics.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "96",
+      "subjectname": "Business studies",
+      "class_id": "110",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/BusinessStudies.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "100",
+      "subjectname": "ಕನ್ನಡ 01",
+      "class_id": "101",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Kannada01.png",
+      "subject_code_id": "1",
+      "status": "1"
+    },
+    {
+      "subject_id": "101",
+      "subjectname": "English 01",
+      "class_id": "101",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/English01.png",
+      "subject_code_id": "3",
+      "status": "1"
+    },
+    {
+      "subject_id": "102",
+      "subjectname": "ಕನ್ನಡ 02",
+      "class_id": "101",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Kannada02.png",
+      "subject_code_id": "2",
+      "status": "1"
+    },
+    {
+      "subject_id": "103",
+      "subjectname": "English 02",
+      "class_id": "101",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/English02.png",
+      "subject_code_id": "4",
+      "status": "1"
+    },
+    {
+      "subject_id": "105",
+      "subjectname": "Mathematics",
+      "class_id": "101",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Mathematics.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "106",
+      "subjectname": "EVS",
+      "class_id": "101",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/EVS.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "107",
+      "subjectname": "Stories",
+      "class_id": "101",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Stories.png",
+      "subject_code_id": "9",
+      "status": "1"
+    },
+    {
+      "subject_id": "108",
+      "subjectname": "Rhymes",
+      "class_id": "101",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Rhymes.png",
+      "subject_code_id": "10",
+      "status": "1"
+    },
+    {
+      "subject_id": "115",
+      "subjectname": "ಕನ್ನಡ 01",
+      "class_id": "102",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Kannada01.png",
+      "subject_code_id": "1",
+      "status": "1"
+    },
+    {
+      "subject_id": "116",
+      "subjectname": "English 01",
+      "class_id": "102",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/English01.png",
+      "subject_code_id": "3",
+      "status": "1"
+    },
+    {
+      "subject_id": "117",
+      "subjectname": "ಕನ್ನಡ 02",
+      "class_id": "102",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Kannada02.png",
+      "subject_code_id": "2",
+      "status": "1"
+    },
+    {
+      "subject_id": "118",
+      "subjectname": "English 02",
+      "class_id": "102",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/English02.png",
+      "subject_code_id": "4",
+      "status": "1"
+    },
+    {
+      "subject_id": "119",
+      "subjectname": "Mathematics",
+      "class_id": "102",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Mathematics.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "120",
+      "subjectname": "EVS",
+      "class_id": "102",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/EVS.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "122",
+      "subjectname": "Stories",
+      "class_id": "102",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Stories.png",
+      "subject_code_id": "9",
+      "status": "1"
+    },
+    {
+      "subject_id": "123",
+      "subjectname": "Rhymes",
+      "class_id": "102",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Rhymes.png",
+      "subject_code_id": "10",
+      "status": "1"
+    },
+    {
+      "subject_id": "130",
+      "subjectname": "ಕನ್ನಡ 01",
+      "class_id": "103",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Kannada01.png",
+      "subject_code_id": "1",
+      "status": "1"
+    },
+    {
+      "subject_id": "131",
+      "subjectname": "English 01",
+      "class_id": "103",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/English01.png",
+      "subject_code_id": "3",
+      "status": "1"
+    },
+    {
+      "subject_id": "132",
+      "subjectname": "ಕನ್ನಡ 02",
+      "class_id": "103",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Kannada02.png",
+      "subject_code_id": "2",
+      "status": "1"
+    },
+    {
+      "subject_id": "133",
+      "subjectname": "English 02",
+      "class_id": "103",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/English02.png",
+      "subject_code_id": "4",
+      "status": "1"
+    },
+    {
+      "subject_id": "135",
+      "subjectname": "Mathematics",
+      "class_id": "103",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Mathematics.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "136",
+      "subjectname": "EVS",
+      "class_id": "103",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/EVS.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "137",
+      "subjectname": "Stories",
+      "class_id": "103",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Stories.png",
+      "subject_code_id": "9",
+      "status": "1"
+    },
+    {
+      "subject_id": "138",
+      "subjectname": "Rhymes",
+      "class_id": "103",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Rhymes.png",
+      "subject_code_id": "10",
+      "status": "1"
+    },
+    {
+      "subject_id": "145",
+      "subjectname": "ಕನ್ನಡ 01",
+      "class_id": "104",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Kannada01.png",
+      "subject_code_id": "1",
+      "status": "1"
+    },
+    {
+      "subject_id": "146",
+      "subjectname": "English 01",
+      "class_id": "104",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/English01.png",
+      "subject_code_id": "3",
+      "status": "1"
+    },
+    {
+      "subject_id": "147",
+      "subjectname": "ಕನ್ನಡ 02",
+      "class_id": "104",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Kannada02.png",
+      "subject_code_id": "2",
+      "status": "1"
+    },
+    {
+      "subject_id": "148",
+      "subjectname": "English 02",
+      "class_id": "104",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/English02.png",
+      "subject_code_id": "4",
+      "status": "1"
+    },
+    {
+      "subject_id": "149",
+      "subjectname": "Mathematics",
+      "class_id": "104",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Mathematics.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "150",
+      "subjectname": "EVS",
+      "class_id": "104",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/EVS.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "155",
+      "subjectname": "ಕನ್ನಡ 01",
+      "class_id": "105",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Kannada01.png",
+      "subject_code_id": "1",
+      "status": "1"
+    },
+    {
+      "subject_id": "156",
+      "subjectname": "English 01",
+      "class_id": "105",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/English01.png",
+      "subject_code_id": "3",
+      "status": "1"
+    },
+    {
+      "subject_id": "157",
+      "subjectname": "ಕನ್ನಡ 02",
+      "class_id": "105",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Kannada02.png",
+      "subject_code_id": "2",
+      "status": "1"
+    },
+    {
+      "subject_id": "158",
+      "subjectname": "English 02",
+      "class_id": "105",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/English02.png",
+      "subject_code_id": "4",
+      "status": "1"
+    },
+    {
+      "subject_id": "159",
+      "subjectname": "Mathematics",
+      "class_id": "105",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Mathematics.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "160",
+      "subjectname": "EVS",
+      "class_id": "105",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/EVS.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "1",
+      "subjectname": "ಕನ್ನಡ 01",
+      "class_id": "106",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Kannada01.png",
+      "subject_code_id": "1",
+      "status": "1"
+    },
+    {
+      "subject_id": "2",
+      "subjectname": "English 01",
+      "class_id": "106",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/English01.png",
+      "subject_code_id": "3",
+      "status": "1"
+    },
+    {
+      "subject_id": "3",
+      "subjectname": "ಕನ್ನಡ 02",
+      "class_id": "106",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Kannada02.png",
+      "subject_code_id": "2",
+      "status": "1"
+    },
+    {
+      "subject_id": "4",
+      "subjectname": "English 02",
+      "class_id": "106",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/English02.png",
+      "subject_code_id": "4",
+      "status": "1"
+    },
+    {
+      "subject_id": "5",
+      "subjectname": "हिंदी 03",
+      "class_id": "106",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Hindi.png",
+      "subject_code_id": "5",
+      "status": "1"
+    },
+    {
+      "subject_id": "6",
+      "subjectname": "Arithmetic",
+      "class_id": "106",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Arithmetic.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+
+    {
+      "subject_id": "8",
+      "subjectname": "Geometry",
+      "class_id": "106",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Geometry.png",
+      "subject_code_id": "6",
+      "status": "1"
+    },
+    {
+      "subject_id": "9",
+      "subjectname": "Physics",
+      "class_id": "106",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Physics.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "10",
+      "subjectname": "Chemistry",
+      "class_id": "106",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Chemistry.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "11",
+      "subjectname": "Biology",
+      "class_id": "106",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Biology.png",
+      "subject_code_id": "7",
+      "status": "1"
+    },
+    {
+      "subject_id": "12",
+      "subjectname": "History",
+      "class_id": "106",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/History.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "13",
+      "subjectname": "Civics",
+      "class_id": "106",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Ecivics.png",
+      "subject_code_id": "8",
+      "status": "1"
+    },
+    {
+      "subject_id": "14",
+      "subjectname": "Geography",
+      "class_id": "106",
+      "board_id": "2",
+      "thumbnails": "assets/subjectimages/Geography.png",
+      "subject_code_id": "8",
+      "status": "1"
+    }
+  ]
+}
